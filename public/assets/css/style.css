@@ -1,0 +1,49 @@
+body.bg-body {
+    background: #0f172a;
+}
+
+.bg-gradient {
+    background: radial-gradient(circle at top, #1d4ed8, #0f172a 50%, #020617);
+}
+
+/* Card mali "glassmorphism" efekt */
+.card {
+    backdrop-filter: blur(16px);
+}
+.ods-wrap .ods-card {
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.ods-wrap .ods-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+    cursor: pointer;
+}
+/* === FLOATING ACTION BUTTON (MOBILE) === */
+.fab-doc {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    z-index: 2000;
+}
+
+
+.fab-doc:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.fab-doc:active {
+    transform: scale(0.96);
+}
+
